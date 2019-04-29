@@ -4,7 +4,7 @@ Bang! 遊戲伺服器的Code說明
 
 [卡牌 Card](https://github.com/jack111331/BigBang/wiki/Card)
 
-[卡牌生成 CardGenFactory](https://github.com/jack111331/BigBang/wiki/CardGenFactory)
+[卡牌生成工廠 CardGenFactory](https://github.com/jack111331/BigBang/wiki/CardGenFactory)
 
 [角色 Character](https://github.com/jack111331/BigBang/wiki/Character)
 
