@@ -5,7 +5,7 @@
 | 屬性名稱 | 屬性說明 | 屬性性質 |
 |-|-|-|
 | Name | 玩家名稱 | string |
-| Identity | 玩家身分 | 自訂義 Team |
+| Identity | 玩家身分 | 自定義 Team |
 ...
 
 
