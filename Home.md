@@ -1,13 +1,17 @@
 Welcome to the BigBang wiki!
 
-Code table
+Bang! 遊戲伺服器的Code說明
 
-[Card](https://github.com/jack111331/BigBang/wiki/Card)
+[卡牌 Card](https://github.com/jack111331/BigBang/wiki/Card)
 
-[CardGenFactory](https://github.com/jack111331/BigBang/wiki/CardGenFactory)
+[卡牌生成 CardGenFactory](https://github.com/jack111331/BigBang/wiki/CardGenFactory)
 
-[Character](https://github.com/jack111331/BigBang/wiki/Character)
+[角色 Character](https://github.com/jack111331/BigBang/wiki/Character)
 
-[Room](https://github.com/jack111331/BigBang/wiki/Room)
+[房間 Room](https://github.com/jack111331/BigBang/wiki/Room)
 
-[Action](https://github.com/jack111331/BigBang/wiki/Action)
+[玩家一般動作 Action](https://github.com/jack111331/BigBang/wiki/Action)
+
+[遊戲事件監聽 Game Event Observer](https://github.com/jack111331/BigBang/wiki/Game-Event-Observer)
+
+[牌堆 Plague](https://github.com/jack111331/BigBang/wiki/Plague)
