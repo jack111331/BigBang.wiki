@@ -11,7 +11,7 @@ DrawCard(CRoom * room, CPlayer * myself) --- 用來讓玩家從牌庫抽牌(感�
 
 用來讓玩家攻擊其他玩家
 
-CRoom裡面放房間的所有資訊, 詳見[Room]()
+CRoom裡面放房間的所有資訊, 詳見[Room](https://github.com/jack111331/BigBang/wiki/Room)
 
 Attack(CRoom * room, CPlayer * myself, CPlayer * target)
 
