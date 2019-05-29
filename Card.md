@@ -22,3 +22,4 @@ Weapon Card , Equipment Card, Prop Card
 |-|-|-|
 |Stagecoach|Yes|Work fine|
 |Indians|Yes|Crash, look into it|
+|Bang!|Yes|No valid attack and revolt|
