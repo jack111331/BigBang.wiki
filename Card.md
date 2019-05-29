@@ -17,3 +17,7 @@ UseCardEffect(CRoom * room, CPlayer * myself, CPlayer * target)
 Weapon Card , Equipment Card, Prop Card
 
 在新增卡牌類別, 並繼承上述其一卡後, 需要寫本卡在父類別(抽象類別)呼叫UseCardEffect時的行為
+
+|Card Name|is Tested|Result|
+|-|-|-|
+|Stagecoach|Yes|Work fine|
