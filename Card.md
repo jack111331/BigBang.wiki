@@ -21,3 +21,4 @@ Weapon Card , Equipment Card, Prop Card
 |Card Name|is Tested|Result|
 |-|-|-|
 |Stagecoach|Yes|Work fine|
+|Indians|Yes|Crash, look into it|
