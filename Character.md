@@ -25,3 +25,7 @@ DrawCard(CRoom * room, CPlayer * myself, CPlayer * target)
 讓玩家攻擊其他玩家
 
 Attack(CRoom * room, CPlayer * myself, CPlayer * target)
+
+|Character|Tested|Description|
+|-|-|
+|El Gringo|Yes|Work Fine|
