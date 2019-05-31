@@ -21,8 +21,8 @@ Weapon Card , Equipment Card, Prop Card
 |Card Name|is Tested|Result|
 |-|-|-|
 |Stagecoach|Yes|Work fine|
-|Indians|Yes|Crash, look into it|
-|Bang!|Yes|No valid attack and revolt|
+|Indians|Yes|Work fine|
+|Bang!|Yes|Work fine|
 |Saloon|Yes|Work fine|
 |Panic|Yes|No effect|
 |Jail|Yes|Can't Equip, and crash|
