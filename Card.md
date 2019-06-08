@@ -24,5 +24,7 @@ Weapon Card , Equipment Card, Prop Card
 |Indians|Yes|Work fine|
 |Bang!|Yes|Work fine|
 |Saloon|Yes|Work fine|
-|Panic|Yes|No effect|
+|Panic|Yes|No effect, attack out of distance will use this card|
 |Jail|Yes|Can't Equip, and crash|
+|Dynamite|Yes|Crash|
+|Barrel|Yes|should wrap determine info|
